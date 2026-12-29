@@ -38,7 +38,7 @@ jobs:
         uses: TinyTapeout/tt-gds-action/gl_test@ttihp27a
 
   # The routed netlist against the RTL, every output pin on every cycle, for
-  # thirteen programs (test/gl_pins/cases.txt). Stronger than the cocotb gate-level
+  # fifteen programs (test/gl_pins/cases.txt). Stronger than the cocotb gate-level
   # test, which compares data memory at the end.
   gl_pins:
     needs: gds
