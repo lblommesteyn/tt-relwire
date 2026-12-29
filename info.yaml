@@ -5,7 +5,7 @@ project:
   discord:      ""
   description:  "Write a protocol once for every participant; four cores run it as controller, target or sniffer from one binary, with on-chip CRC"
   language:     "Verilog"
-  clock_hz:     50000000
+  clock_hz:     66666667
   tiles: "8x4"
   top_module:  "tt_um_relwire"
   source_files:
