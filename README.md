@@ -36,5 +36,5 @@ prints the bus and what each core saw.
 | `relwire/` | compiler, reference model, example protocols, host library, proofs, all tests |
 
 `relwire/` is a copy of [lblommesteyn/relwire](https://github.com/lblommesteyn/relwire)
-at `568bde5f4254` (`SOURCE_REV`), and `src/` is generated from it. CI checks that
+at `303110b6c6c9` (`SOURCE_REV`), and `src/` is generated from it. CI checks that
 the two match. Licensed under [Apache 2.0](LICENSE), documentation included.
